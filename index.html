@@ -4,33 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-  <title>ReRoom AI – AI room redesigns in minutes</title>
+  <title>AI MVP Landing Page – demo-ready frontend for startup founders</title>
 
   <!-- Primary SEO -->
   <meta
     name="description"
-    content="Upload a photo of your room and instantly generate multiple AI interior redesigns in modern, loft, Scandinavian and more styles."
+    content="A demo-ready AI MVP landing page for startup founders: investor pitch, waitlist capture, and believable AI flow simulation (upload → processing → results)."
   />
-  <meta name="author" content="ReRoom AI" />
+  <meta name="author" content="AI MVP Landing Page" />
   <link rel="canonical" href="https://example.com/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="ReRoom AI" />
-  <meta property="og:title" content="ReRoom AI – AI room redesigns in minutes" />
+  <meta property="og:site_name" content="AI MVP Landing Page" />
+  <meta property="og:title" content="AI MVP Landing Page – demo-ready frontend for founders" />
   <meta
     property="og:description"
-    content="ReRoom AI turns a single room photo into multiple interior concepts – modern, loft, minimal and more – in seconds."
+    content="Launch faster: a production-quality AI MVP landing page for demos, investor pitches, and early customer validation. No backend required."
   />
   <meta property="og:url" content="https://example.com/" />
   <meta property="og:image" content="assets/og-preview.jpg" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="ReRoom AI – AI room redesigns in minutes" />
+  <meta name="twitter:title" content="AI MVP Landing Page – demo-ready frontend for founders" />
   <meta
     name="twitter:description"
-    content="Upload a photo and explore multiple AI-generated interior redesigns for your room."
+    content="A production-quality AI MVP landing page for startups: pitch-ready demo, waitlist, and simulated AI generation flow."
   />
   <meta name="twitter:image" content="assets/og-preview.jpg" />
 
@@ -54,13 +54,14 @@
   <!-- ===== HEADER ===== -->
   <header class="site-header">
     <div class="header-inner">
-      <div class="header-logo">ReRoom AI</div>
+      <div class="header-logo">AI MVP Landing</div>
 
       <nav class="header-nav">
         <a href="#how" class="nav-link">How it works</a>
+        <a href="#results" class="nav-link">Demo</a>
         <a href="#pricing" class="nav-link">Pricing</a>
         <a href="#faq" class="nav-link">FAQ</a>
-        <button class="upload-btn" type="button">Upload photo</button>
+        <button class="upload-btn" type="button" data-open-upload>Try the demo</button>
       </nav>
     </div>
   </header>
@@ -68,8 +69,8 @@
   <!-- ===== STICKY MINI CTA ===== -->
   <div class="sticky-cta" id="stickyCta">
     <div class="sticky-cta-inner">
-      <span class="sticky-cta-text">Ready to see your room in new styles?</span>
-      <button type="button" class="sticky-cta-btn">Upload photo</button>
+      <span class="sticky-cta-text">Need something pitch-ready by this week?</span>
+      <button type="button" class="sticky-cta-btn" data-open-upload>Run the demo</button>
     </div>
   </div>
 
@@ -77,12 +78,52 @@
   <section class="hero reveal">
     <div class="hero-inner">
       <div class="hero-content">
-        <h1 class="hero-title">ReRoom AI</h1>
+        <h1 class="hero-title">Launch your AI product demo in days</h1>
+
         <p class="hero-subtitle">
-          Upload a photo and instantly generate stunning AI room redesigns
+          A production-quality MVP landing page for startup founders — built to collect signups,
+          show a believable AI flow, and pitch confidently to investors and early customers.
         </p>
-        <button class="hero-button" type="button">Get started</button>
-        <p class="hero-caption">100% free demo — No credit card required</p>
+
+        <button class="hero-button" type="button" data-open-upload>Try the AI flow</button>
+
+        <p class="hero-caption">No backend • No API keys • Works on GitHub Pages</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / POSITIONING (uses existing styling) ===== -->
+  <section class="how reveal" id="about">
+    <div class="how-inner">
+      <h2 class="how-title">Built for founders who need speed</h2>
+      <p class="how-subtitle">
+        This template helps you validate your idea fast — before you spend weeks building infrastructure.
+      </p>
+
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="how-step-number">✓</div>
+          <h3 class="how-step-title">Pitch-ready UI</h3>
+          <p class="how-step-text">
+            Clean design, clear value prop, and strong CTAs — so your product looks real even before the backend exists.
+          </p>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-number">✓</div>
+          <h3 class="how-step-title">Believable AI demo flow</h3>
+          <p class="how-step-text">
+            The page simulates the key steps users expect: upload → processing → results, with progress + states.
+          </p>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-number">✓</div>
+          <h3 class="how-step-title">Easy to customize</h3>
+          <p class="how-step-text">
+            Swap copy, assets, and styles in minutes. Later, connect a real API without rewriting the UI.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -91,30 +132,30 @@
   <section class="how reveal" id="how">
     <div class="how-inner">
       <h2 class="how-title">How it works</h2>
-      <p class="how-subtitle">Redesign your room with AI in three simple steps</p>
+      <p class="how-subtitle">A simple path to a convincing AI MVP demo</p>
 
       <div class="how-steps">
         <div class="how-step">
           <div class="how-step-number">1</div>
-          <h3 class="how-step-title">Upload your room</h3>
+          <h3 class="how-step-title">Choose your demo input</h3>
           <p class="how-step-text">
-            Take a photo of your room on your phone or camera and upload it to ReRoom AI.
+            Upload an image (or keep it as a simulated flow). The UI handles preview, states, and user guidance.
           </p>
         </div>
 
         <div class="how-step">
           <div class="how-step-number">2</div>
-          <h3 class="how-step-title">Pick styles</h3>
+          <h3 class="how-step-title">Run the “AI processing”</h3>
           <p class="how-step-text">
-            Choose from modern, loft, minimal, Scandinavian and more interior styles.
+            Progress + status messages mimic real generation so investors and users instantly understand the value.
           </p>
         </div>
 
         <div class="how-step">
           <div class="how-step-number">3</div>
-          <h3 class="how-step-title">Get instant redesigns</h3>
+          <h3 class="how-step-title">Show results + comparisons</h3>
           <p class="how-step-text">
-            AI generates multiple redesign options for you to compare, save or share.
+            Visual results grid and a before/after lightbox create a “product moment” people remember.
           </p>
         </div>
       </div>
@@ -124,8 +165,10 @@
   <!-- ===== SEE HOW IT WORKS (VIDEO) ===== -->
   <section class="see-video reveal">
     <div class="see-video-inner">
-      <h2 class="see-video-title">See how it works</h2>
-      <p class="see-video-subtext">Watch a quick demo of how ReRoom AI redesigns any room in seconds</p>
+      <h2 class="see-video-title">Show it in under 30 seconds</h2>
+      <p class="see-video-subtext">
+        Replace this block with a real Loom/YouTube video later. For now, it sells the “how it works” fast.
+      </p>
 
       <div class="video-container">
         <img class="video-thumb" src="https://picsum.photos/900/500" alt="Demo video preview" />
@@ -134,42 +177,42 @@
     </div>
   </section>
 
-  <!-- ===== RESULTS (BEFORE / AFTER) ===== -->
+  <!-- ===== RESULTS (DEMO) ===== -->
   <section class="results reveal" id="results">
     <div class="results-inner">
-      <h2 class="results-title">Real Interior Transformations</h2>
-      <p class="results-subtitle">Before &amp; after generated by AI</p>
+      <h2 class="results-title">Interactive demo</h2>
+      <p class="results-subtitle">Simulated AI generation flow (no backend required)</p>
 
       <!-- Style switcher (hidden until results exist) -->
       <div class="style-switcher hidden" id="styleSwitcher" aria-label="Choose style">
-        <span class="style-switcher-label">Style</span>
+        <span class="style-switcher-label">Mode</span>
 
-        <div class="style-switcher-pills" role="tablist" aria-label="Styles">
+        <div class="style-switcher-pills" role="tablist" aria-label="Modes">
           <button class="style-pill is-active" type="button" data-style="modern" role="tab" aria-selected="true">
-            Modern
+            Variant A
           </button>
           <button class="style-pill" type="button" data-style="scandinavian" role="tab" aria-selected="false">
-            Scandinavian
+            Variant B
           </button>
           <button class="style-pill" type="button" data-style="loft" role="tab" aria-selected="false">
-            Loft
+            Variant C
           </button>
         </div>
 
-        <span class="style-switcher-tip">Tip: try other styles — results update instantly</span>
+        <span class="style-switcher-tip">Tip: switch variants to show different “results” instantly</span>
       </div>
 
       <!-- Empty / Generation state -->
       <div class="results-empty" id="resultsEmpty">
-        <div class="results-empty-badge">AI Preview</div>
+        <div class="results-empty-badge">AI MVP Demo</div>
 
-        <h3 class="results-empty-title">Upload a room photo to generate redesigns</h3>
+        <h3 class="results-empty-title">Run a realistic AI flow</h3>
         <p class="results-empty-text">
-          We’ll simulate the generation flow (like a real product): analyzing → styling → rendering.
+          This page demonstrates the core UX loop: upload → processing → results. Use it for pitching and validation.
         </p>
 
         <div class="results-empty-actions">
-          <button class="upload-btn" type="button" data-open-upload>Upload photo</button>
+          <button class="upload-btn" type="button" data-open-upload>Upload input</button>
           <button class="results-ghost-btn" type="button" id="demoGenerateBtn">Run demo generation</button>
         </div>
 
@@ -182,18 +225,18 @@
       <!-- Grid (hidden until generation starts) -->
       <div class="results-grid hidden" id="resultsGrid" aria-label="Generated results grid">
         <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
-          <img class="result-before" alt="Room before AI redesign 1" loading="lazy" />
-          <img class="result-after" alt="Room after AI redesign 1" loading="lazy" />
+          <img class="result-before" alt="Demo input 1" loading="lazy" />
+          <img class="result-after" alt="Demo output 1" loading="lazy" />
         </div>
 
         <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
-          <img class="result-before" alt="Room before AI redesign 2" loading="lazy" />
-          <img class="result-after" alt="Room after AI redesign 2" loading="lazy" />
+          <img class="result-before" alt="Demo input 2" loading="lazy" />
+          <img class="result-after" alt="Demo output 2" loading="lazy" />
         </div>
 
         <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
-          <img class="result-before" alt="Room before AI redesign 3" loading="lazy" />
-          <img class="result-after" alt="Room after AI redesign 3" loading="lazy" />
+          <img class="result-before" alt="Demo input 3" loading="lazy" />
+          <img class="result-after" alt="Demo output 3" loading="lazy" />
         </div>
       </div>
     </div>
@@ -202,42 +245,39 @@
   <!-- ===== TESTIMONIALS ===== -->
   <section class="testimonials reveal">
     <div class="testimonials-inner">
-      <h2 class="testimonials-title">Loved by designers &amp; hosts</h2>
+      <h2 class="testimonials-title">Used for pitching, hiring, and validation</h2>
       <p class="testimonials-subtitle">
-        ReRoom AI helps busy people redesign apartments, rentals and offices in minutes
+        This is the kind of “looks real” frontend founders use to get meetings and feedback fast
       </p>
 
       <div class="testimonials-grid">
         <article class="testimonial-card">
           <p class="testimonial-text">
-            I use ReRoom AI to prepare 3–4 concepts for each client. They choose faster,
-            and I close projects in days, not weeks.
+            “We shipped a demo in 48 hours. It helped us get investor calls and collect a waitlist before the backend existed.”
           </p>
           <div class="testimonial-meta">
-            <span class="testimonial-name">Anna K.</span>
-            <span class="testimonial-role">Interior designer</span>
+            <span class="testimonial-name">Founder</span>
+            <span class="testimonial-role">Pre-seed AI startup</span>
           </div>
         </article>
 
         <article class="testimonial-card">
           <p class="testimonial-text">
-            I redesigned my Airbnb living room over a weekend using ideas from ReRoom AI.
-            Occupancy went up and the photos look amazing.
+            “The simulated flow feels real — upload, processing, results. It made customer interviews 10× easier.”
           </p>
           <div class="testimonial-meta">
-            <span class="testimonial-name">Marco R.</span>
-            <span class="testimonial-role">Airbnb host</span>
+            <span class="testimonial-name">PM</span>
+            <span class="testimonial-role">AI product team</span>
           </div>
         </article>
 
         <article class="testimonial-card">
           <p class="testimonial-text">
-            We test new layouts for our office before calling a contractor.
-            It saves time, money and a lot of back-and-forth.
+            “We used this template to test messaging and pricing. Fast iterations, clean UI, easy to customize.”
           </p>
           <div class="testimonial-meta">
-            <span class="testimonial-name">Laura S.</span>
-            <span class="testimonial-role">Startup founder</span>
+            <span class="testimonial-name">Growth</span>
+            <span class="testimonial-role">Early-stage startup</span>
           </div>
         </article>
       </div>
@@ -247,29 +287,29 @@
   <!-- ===== PRICING ===== -->
   <section class="pricing reveal" id="pricing">
     <div class="pricing-inner">
-      <h2 class="pricing-title">Choose your plan</h2>
-      <p class="pricing-subtitle">Unlock full resolution redesigns &amp; unlimited styles</p>
+      <h2 class="pricing-title">Pricing</h2>
+      <p class="pricing-subtitle">Choose a path: demo-only, or a full MVP build</p>
 
       <div class="pricing-cards">
         <div class="pricing-card">
-          <h3 class="plan-name">Starter</h3>
+          <h3 class="plan-name">Template</h3>
           <p class="plan-price">€0</p>
-          <p class="plan-desc">1 free redesign</p>
-          <button class="plan-button" type="button">Try for Free</button>
+          <p class="plan-desc">Use the demo as-is</p>
+          <button class="plan-button" type="button" data-open-upload>Try the demo</button>
         </div>
 
         <div class="pricing-card featured">
-          <h3 class="plan-name">Pro</h3>
-          <p class="plan-price">€19</p>
-          <p class="plan-desc">20 redesigns / month</p>
-          <button class="plan-button featured-btn" type="button">Get Pro</button>
+          <h3 class="plan-name">Founder Pack</h3>
+          <p class="plan-price">€299</p>
+          <p class="plan-desc">Copy + branding + deployment</p>
+          <button class="plan-button featured-btn" type="button">Request setup</button>
         </div>
 
         <div class="pricing-card">
-          <h3 class="plan-name">Business</h3>
-          <p class="plan-price">€49</p>
-          <p class="plan-desc">Unlimited redesigns</p>
-          <button class="plan-button" type="button">Start Business</button>
+          <h3 class="plan-name">MVP Build</h3>
+          <p class="plan-price">€1490</p>
+          <p class="plan-desc">Frontend + API integration</p>
+          <button class="plan-button" type="button">Book a call</button>
         </div>
       </div>
     </div>
@@ -279,12 +319,12 @@
   <section class="cta reveal">
     <div class="cta-inner">
       <div class="cta-box">
-        <h2 class="cta-title">Upgrade your space in minutes with AI</h2>
+        <h2 class="cta-title">Want a pitch-ready AI MVP by next week?</h2>
         <p class="cta-subtext">
-          Upload your room photo and get multiple redesign styles instantly — modern, loft,
-          minimalistic and more.
+          Start with this demo template, then connect your real model when you’re ready.
+          Investors and early users care about the experience — this delivers it fast.
         </p>
-        <button class="upload-btn" type="button">Upload photo</button>
+        <button class="upload-btn" type="button" data-open-upload>Run the demo</button>
       </div>
     </div>
   </section>
@@ -293,27 +333,36 @@
   <section class="faq reveal" id="faq">
     <div class="faq-inner">
       <h2 class="faq-title">FAQ</h2>
-      <p class="faq-subtitle">Answers to common questions</p>
+      <p class="faq-subtitle">Founder-focused answers</p>
 
       <div class="faq-list">
         <div class="faq-item">
           <div class="faq-header">
-            <span class="faq-question">How many redesigns do I get?</span>
+            <span class="faq-question">Does this work without a backend?</span>
             <span class="faq-icon">+</span>
           </div>
           <div class="faq-answer">
-            On the free plan you get 1 redesign, on Pro 20 per month, and Business is unlimited.
+            Yes. It simulates an AI generation flow so you can pitch, validate, and collect signups before building infra.
           </div>
         </div>
 
         <div class="faq-item">
           <div class="faq-header">
-            <span class="faq-question">Do I need design experience?</span>
+            <span class="faq-question">Can I connect a real AI model later?</span>
             <span class="faq-icon">+</span>
           </div>
           <div class="faq-answer">
-            No. Just upload your photo, pick styles and let the AI propose layouts and concepts
-            you can share with your contractor or designer.
+            Absolutely. Keep the UI and swap the demo generator with an API call when your backend is ready.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">Can this be hosted for free?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            Yes — GitHub Pages works great for static demos like this. Perfect for sharing with investors and users.
           </div>
         </div>
       </div>
@@ -325,20 +374,18 @@
     <div class="legal-inner">
       <h2 class="legal-title">Terms &amp; Privacy</h2>
       <p class="legal-subtitle">
-        Short, human-readable summary of how ReRoom AI works, what you can expect,
-        and how we treat your data.
+        Short, human-readable summary of what this demo is and how uploads are handled.
       </p>
 
       <div class="legal-grid">
         <article class="legal-card" id="terms">
           <h3 class="legal-card-title">Terms of use</h3>
           <p class="legal-text">
-            ReRoom AI is provided “as is” for visual concept generation only and does not
-            replace professional architectural or engineering plans.
+            This site is a UI demo for an AI MVP experience. It’s provided “as is” and is intended for product prototyping,
+            pitching, and validation workflows.
           </p>
           <p class="legal-text">
-            You’re responsible for verifying that any redesign is safe, compliant with local
-            regulations and feasible before construction.
+            If you connect a real backend later, you are responsible for compliance, safety, and appropriate content handling.
           </p>
           <p class="legal-text">
             By uploading images you confirm that you own the rights or have permission to use them.
@@ -348,14 +395,14 @@
         <article class="legal-card" id="privacy">
           <h3 class="legal-card-title">Privacy</h3>
           <p class="legal-text">
-            We use your uploaded photos solely to generate redesigns and improve the quality
-            of our models — never for resale as stock content.
+            In this demo version, uploads are used only for local preview and simulated UI states.
+            No images are sold or shared.
           </p>
           <p class="legal-text">
-            You can request deletion of your renders and uploads at any time by contacting our team.
+            If you later integrate analytics or a backend, document your storage and retention policies clearly.
           </p>
           <p class="legal-text">
-            We do not sell personal data to third parties. Analytics is aggregated and anonymised.
+            We recommend aggregated, anonymised analytics only — and always with user consent where required.
           </p>
         </article>
       </div>
@@ -365,24 +412,25 @@
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="footer-inner">
-      <h3 class="footer-brand">ReRoom AI</h3>
+      <h3 class="footer-brand">AI MVP Landing</h3>
 
       <div class="footer-links">
         <a href="#how" class="nav-link">How it works</a>
+        <a href="#results" class="nav-link">Demo</a>
         <a href="#pricing" class="nav-link">Pricing</a>
         <a href="#faq" class="nav-link">FAQ</a>
         <a href="#terms" class="nav-link">Terms</a>
         <a href="#privacy" class="nav-link">Privacy</a>
       </div>
 
-      <p class="footer-copy">© 2025 ReRoom AI — All rights reserved</p>
+      <p class="footer-copy">© 2025 AI MVP Landing — Demo template</p>
     </div>
   </footer>
 
   <!-- ===== UPLOAD MODAL ===== -->
   <div class="modal hidden" id="uploadModal">
     <div class="modal-content">
-      <h2>Upload your photo</h2>
+      <h2>Upload input (optional)</h2>
 
       <form id="uploadForm">
         <input type="file" id="fileInput" accept="image/*" />
@@ -392,7 +440,7 @@
         </div>
 
         <div class="modal-buttons">
-          <button type="submit" class="upload-submit">Upload</button>
+          <button type="submit" class="upload-submit">Use this input</button>
           <button type="button" class="close-modal">Cancel</button>
         </div>
       </form>
@@ -415,8 +463,8 @@
       <button class="ba-close" id="baClose" type="button" aria-label="Close">×</button>
 
       <div class="ba-head">
-        <div class="ba-title">Before / After</div>
-        <div class="ba-style" id="baStyleLabel">Style: —</div>
+        <div class="ba-title">Demo comparison</div>
+        <div class="ba-style" id="baStyleLabel">Variant: —</div>
       </div>
 
       <div class="ba-stage" id="baStage" aria-label="Drag to compare before and after">
@@ -426,8 +474,8 @@
         </div>
 
         <div class="ba-handle" id="baHandle" aria-hidden="true"></div>
-        <div class="ba-tag ba-tag-before">Before</div>
-        <div class="ba-tag ba-tag-after">After</div>
+        <div class="ba-tag ba-tag-before">Input</div>
+        <div class="ba-tag ba-tag-after">Result</div>
       </div>
 
       <div class="ba-foot">
@@ -439,3 +487,5 @@
   <script src="script.js"></script>
 </body>
 </html>
+
+
