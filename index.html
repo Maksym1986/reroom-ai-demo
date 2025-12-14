@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <title>ReRoom AI – AI room redesigns in minutes</title>
+
+  <!-- Primary SEO -->
+  <meta
+    name="description"
+    content="Upload a photo of your room and instantly generate multiple AI interior redesigns in modern, loft, Scandinavian and more styles."
+  />
+  <meta name="author" content="ReRoom AI" />
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ReRoom AI" />
+  <meta property="og:title" content="ReRoom AI – AI room redesigns in minutes" />
+  <meta
+    property="og:description"
+    content="ReRoom AI turns a single room photo into multiple interior concepts – modern, loft, minimal and more – in seconds."
+  />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="assets/og-preview.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ReRoom AI – AI room redesigns in minutes" />
+  <meta
+    name="twitter:description"
+    content="Upload a photo and explore multiple AI-generated interior redesigns for your room."
+  />
+  <meta name="twitter:image" content="assets/og-preview.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/site.webmanifest" />
+
+  <!-- Styles & Fonts -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-logo">ReRoom AI</div>
+
+      <nav class="header-nav">
+        <a href="#how" class="nav-link">How it works</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <button class="upload-btn" type="button">Upload photo</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== STICKY MINI CTA ===== -->
+  <div class="sticky-cta" id="stickyCta">
+    <div class="sticky-cta-inner">
+      <span class="sticky-cta-text">Ready to see your room in new styles?</span>
+      <button type="button" class="sticky-cta-btn">Upload photo</button>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero reveal">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-title">ReRoom AI</h1>
+        <p class="hero-subtitle">
+          Upload a photo and instantly generate stunning AI room redesigns
+        </p>
+        <button class="hero-button" type="button">Get started</button>
+        <p class="hero-caption">100% free demo — No credit card required</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how reveal" id="how">
+    <div class="how-inner">
+      <h2 class="how-title">How it works</h2>
+      <p class="how-subtitle">Redesign your room with AI in three simple steps</p>
+
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="how-step-number">1</div>
+          <h3 class="how-step-title">Upload your room</h3>
+          <p class="how-step-text">
+            Take a photo of your room on your phone or camera and upload it to ReRoom AI.
+          </p>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-number">2</div>
+          <h3 class="how-step-title">Pick styles</h3>
+          <p class="how-step-text">
+            Choose from modern, loft, minimal, Scandinavian and more interior styles.
+          </p>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-number">3</div>
+          <h3 class="how-step-title">Get instant redesigns</h3>
+          <p class="how-step-text">
+            AI generates multiple redesign options for you to compare, save or share.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEE HOW IT WORKS (VIDEO) ===== -->
+  <section class="see-video reveal">
+    <div class="see-video-inner">
+      <h2 class="see-video-title">See how it works</h2>
+      <p class="see-video-subtext">Watch a quick demo of how ReRoom AI redesigns any room in seconds</p>
+
+      <div class="video-container">
+        <img class="video-thumb" src="https://picsum.photos/900/500" alt="Demo video preview" />
+        <button class="video-play-btn" type="button">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESULTS (BEFORE / AFTER) ===== -->
+  <section class="results reveal" id="results">
+    <div class="results-inner">
+      <h2 class="results-title">Real Interior Transformations</h2>
+      <p class="results-subtitle">Before &amp; after generated by AI</p>
+
+      <!-- Style switcher (hidden until results exist) -->
+      <div class="style-switcher hidden" id="styleSwitcher" aria-label="Choose style">
+        <span class="style-switcher-label">Style</span>
+
+        <div class="style-switcher-pills" role="tablist" aria-label="Styles">
+          <button class="style-pill is-active" type="button" data-style="modern" role="tab" aria-selected="true">
+            Modern
+          </button>
+          <button class="style-pill" type="button" data-style="scandinavian" role="tab" aria-selected="false">
+            Scandinavian
+          </button>
+          <button class="style-pill" type="button" data-style="loft" role="tab" aria-selected="false">
+            Loft
+          </button>
+        </div>
+
+        <span class="style-switcher-tip">Tip: try other styles — results update instantly</span>
+      </div>
+
+      <!-- Empty / Generation state -->
+      <div class="results-empty" id="resultsEmpty">
+        <div class="results-empty-badge">AI Preview</div>
+
+        <h3 class="results-empty-title">Upload a room photo to generate redesigns</h3>
+        <p class="results-empty-text">
+          We’ll simulate the generation flow (like a real product): analyzing → styling → rendering.
+        </p>
+
+        <div class="results-empty-actions">
+          <button class="upload-btn" type="button" data-open-upload>Upload photo</button>
+          <button class="results-ghost-btn" type="button" id="demoGenerateBtn">Run demo generation</button>
+        </div>
+
+        <div class="results-status" id="resultsStatus" aria-live="polite"></div>
+        <div class="results-progress" aria-hidden="true">
+          <span class="results-progress-bar" id="resultsProgressBar"></span>
+        </div>
+      </div>
+
+      <!-- Grid (hidden until generation starts) -->
+      <div class="results-grid hidden" id="resultsGrid" aria-label="Generated results grid">
+        <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
+          <img class="result-before" alt="Room before AI redesign 1" loading="lazy" />
+          <img class="result-after" alt="Room after AI redesign 1" loading="lazy" />
+        </div>
+
+        <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
+          <img class="result-before" alt="Room before AI redesign 2" loading="lazy" />
+          <img class="result-after" alt="Room after AI redesign 2" loading="lazy" />
+        </div>
+
+        <div class="result-card" role="button" tabindex="0" aria-label="Open before and after comparison">
+          <img class="result-before" alt="Room before AI redesign 3" loading="lazy" />
+          <img class="result-after" alt="Room after AI redesign 3" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials reveal">
+    <div class="testimonials-inner">
+      <h2 class="testimonials-title">Loved by designers &amp; hosts</h2>
+      <p class="testimonials-subtitle">
+        ReRoom AI helps busy people redesign apartments, rentals and offices in minutes
+      </p>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <p class="testimonial-text">
+            I use ReRoom AI to prepare 3–4 concepts for each client. They choose faster,
+            and I close projects in days, not weeks.
+          </p>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Anna K.</span>
+            <span class="testimonial-role">Interior designer</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="testimonial-text">
+            I redesigned my Airbnb living room over a weekend using ideas from ReRoom AI.
+            Occupancy went up and the photos look amazing.
+          </p>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Marco R.</span>
+            <span class="testimonial-role">Airbnb host</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="testimonial-text">
+            We test new layouts for our office before calling a contractor.
+            It saves time, money and a lot of back-and-forth.
+          </p>
+          <div class="testimonial-meta">
+            <span class="testimonial-name">Laura S.</span>
+            <span class="testimonial-role">Startup founder</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing reveal" id="pricing">
+    <div class="pricing-inner">
+      <h2 class="pricing-title">Choose your plan</h2>
+      <p class="pricing-subtitle">Unlock full resolution redesigns &amp; unlimited styles</p>
+
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <h3 class="plan-name">Starter</h3>
+          <p class="plan-price">€0</p>
+          <p class="plan-desc">1 free redesign</p>
+          <button class="plan-button" type="button">Try for Free</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <h3 class="plan-name">Pro</h3>
+          <p class="plan-price">€19</p>
+          <p class="plan-desc">20 redesigns / month</p>
+          <button class="plan-button featured-btn" type="button">Get Pro</button>
+        </div>
+
+        <div class="pricing-card">
+          <h3 class="plan-name">Business</h3>
+          <p class="plan-price">€49</p>
+          <p class="plan-desc">Unlimited redesigns</p>
+          <button class="plan-button" type="button">Start Business</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta reveal">
+    <div class="cta-inner">
+      <div class="cta-box">
+        <h2 class="cta-title">Upgrade your space in minutes with AI</h2>
+        <p class="cta-subtext">
+          Upload your room photo and get multiple redesign styles instantly — modern, loft,
+          minimalistic and more.
+        </p>
+        <button class="upload-btn" type="button">Upload photo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq reveal" id="faq">
+    <div class="faq-inner">
+      <h2 class="faq-title">FAQ</h2>
+      <p class="faq-subtitle">Answers to common questions</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">How many redesigns do I get?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            On the free plan you get 1 redesign, on Pro 20 per month, and Business is unlimited.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <span class="faq-question">Do I need design experience?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            No. Just upload your photo, pick styles and let the AI propose layouts and concepts
+            you can share with your contractor or designer.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEGAL: TERMS & PRIVACY ===== -->
+  <section class="legal reveal">
+    <div class="legal-inner">
+      <h2 class="legal-title">Terms &amp; Privacy</h2>
+      <p class="legal-subtitle">
+        Short, human-readable summary of how ReRoom AI works, what you can expect,
+        and how we treat your data.
+      </p>
+
+      <div class="legal-grid">
+        <article class="legal-card" id="terms">
+          <h3 class="legal-card-title">Terms of use</h3>
+          <p class="legal-text">
+            ReRoom AI is provided “as is” for visual concept generation only and does not
+            replace professional architectural or engineering plans.
+          </p>
+          <p class="legal-text">
+            You’re responsible for verifying that any redesign is safe, compliant with local
+            regulations and feasible before construction.
+          </p>
+          <p class="legal-text">
+            By uploading images you confirm that you own the rights or have permission to use them.
+          </p>
+        </article>
+
+        <article class="legal-card" id="privacy">
+          <h3 class="legal-card-title">Privacy</h3>
+          <p class="legal-text">
+            We use your uploaded photos solely to generate redesigns and improve the quality
+            of our models — never for resale as stock content.
+          </p>
+          <p class="legal-text">
+            You can request deletion of your renders and uploads at any time by contacting our team.
+          </p>
+          <p class="legal-text">
+            We do not sell personal data to third parties. Analytics is aggregated and anonymised.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <h3 class="footer-brand">ReRoom AI</h3>
+
+      <div class="footer-links">
+        <a href="#how" class="nav-link">How it works</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#terms" class="nav-link">Terms</a>
+        <a href="#privacy" class="nav-link">Privacy</a>
+      </div>
+
+      <p class="footer-copy">© 2025 ReRoom AI — All rights reserved</p>
+    </div>
+  </footer>
+
+  <!-- ===== UPLOAD MODAL ===== -->
+  <div class="modal hidden" id="uploadModal">
+    <div class="modal-content">
+      <h2>Upload your photo</h2>
+
+      <form id="uploadForm">
+        <input type="file" id="fileInput" accept="image/*" />
+
+        <div class="preview hidden">
+          <img id="previewImage" src="https://picsum.photos/600/350" alt="Preview" />
+        </div>
+
+        <div class="modal-buttons">
+          <button type="submit" class="upload-submit">Upload</button>
+          <button type="button" class="close-modal">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay hidden"></div>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" aria-label="Back to top">↑</button>
+
+  <!-- Toast container -->
+  <div id="toastContainer"></div>
+
+  <!-- ===== LIGHTBOX: Before/After (DRAG ON IMAGE, no range) ===== -->
+  <div class="ba-lightbox hidden" id="baLightbox" aria-hidden="true">
+    <div class="ba-overlay" id="baOverlay"></div>
+
+    <div class="ba-modal" role="dialog" aria-modal="true" aria-label="Before and After comparison">
+      <button class="ba-close" id="baClose" type="button" aria-label="Close">×</button>
+
+      <div class="ba-head">
+        <div class="ba-title">Before / After</div>
+        <div class="ba-style" id="baStyleLabel">Style: —</div>
+      </div>
+
+      <div class="ba-stage" id="baStage" aria-label="Drag to compare before and after">
+        <img class="ba-img ba-img-before" id="baImgBefore" alt="Before" />
+        <div class="ba-after" id="baAfterWrap">
+          <img class="ba-img ba-img-after" id="baImgAfter" alt="After" />
+        </div>
+
+        <div class="ba-handle" id="baHandle" aria-hidden="true"></div>
+        <div class="ba-tag ba-tag-before">Before</div>
+        <div class="ba-tag ba-tag-after">After</div>
+      </div>
+
+      <div class="ba-foot">
+        <span class="ba-hint">Tip: drag anywhere on the image (mouse or touch)</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
